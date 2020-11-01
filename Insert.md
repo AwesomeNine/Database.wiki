@@ -7,5 +7,3 @@ $table->insert(array(
 	'columnB' => 'value',
 ), array( '%s', '%s' ) );
 ```
-
----
