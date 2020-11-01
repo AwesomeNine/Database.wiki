@@ -12,3 +12,6 @@ Documentation:
 
 3. [Update](https://github.com/AwesomeNine/Database/wiki/Update)  
 	How to do update statements
+
+4. [Delete](https://github.com/AwesomeNine/Database/wiki/Delete)  
+	How to do delete statements
