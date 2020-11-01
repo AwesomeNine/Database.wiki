@@ -9,3 +9,6 @@ Documentation:
 
 2. [Insert](https://github.com/AwesomeNine/Database/wiki/Insert)  
 	How to do insert statements
+
+3. [Update](https://github.com/AwesomeNine/Database/wiki/Update)  
+	How to do update statements
